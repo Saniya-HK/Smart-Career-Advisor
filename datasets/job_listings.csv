@@ -1,0 +1,11 @@
+id,title,company,location,type,experience,salary,skillsRequired,description
+job_1,Full Stack Developer,TechCorp,Bengaluru,remote,entry,$50k - $70k,React.js|Node.js|JavaScript|TypeScript|HTML|MySQL,Develop client-side components and server-side APIs for modern cloud applications.
+job_2,Software Engineer II,InnovaSoft,Remote,remote,mid,$80k - $110k,Java|Spring Boot|MySQL|Git|Docker|REST APIs,Design robust backend logic, optimize database queries, with unit testing coverage.
+job_3,Data Scientist,DataMind,Bengaluru,on-site,entry,$60k - $80k,Python|SQL|Pandas|scikit-learn|MySQL|Java,Work with structured database repositories, analyze trends, and prepare predictive models.
+job_4,AI & ML Engineer,NeuroLabs,Remote,remote,mid,$130k - $160k,Python|TensorFlow|PyTorch|AI/ML|OpenCV|LBPH,Develop computer vision systems and LLM orchestration wrappers.
+job_5,Cybersecurity Analyst,SecureGrid,On-site,on-site,entry,$70k - $90k,Cyber Security|Networking|Linux|MySQL,Conduct penetration testing, coordinate audits, and secure local enterprise databases.
+job_6,Cloud Systems Architect,CloudScaling,Hybrid,hybrid,senior,$150k - $190k,AWS/Cloud Services|Docker|Kubernetes|Linux,Build high-availability scalable server-side systems on AWS and Google Cloud platform.
+job_7,DevOps Engineer,PipelineInc,Remote,remote,mid,$100k - $130k,Dockerfile|Docker|Git|GitHub|Jenkins|AWS/Cloud Services|Linux,Maintain CI/CD pipelines, automate secure cloud infrastructure, monitor logging nodes.
+job_8,UI/UX Product Designer,DesignVibe,Bengaluru,hybrid,mid,$65k - $85k,UI/UX Design|Figma|HTML|JavaScript,Design beautiful consumer apps, wireframes, and responsive user flows.
+job_9,Mobile App Specialist,AppLaunch,Remote,remote,mid,$90k - $120k,React Native|TypeScript|iOS|Android,Build top-tier Android and iOS mobile apps focusing on fluid transitions.
+job_10,Product Manager,MarketLeaders,On-site,on-site,mid,$110k - $140k,Agile|Product Management|Jira|Roadmap,Coordinate cross-functional teams, direct milestones, and analyze customer dashboards.

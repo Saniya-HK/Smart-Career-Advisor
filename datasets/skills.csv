@@ -1,0 +1,12 @@
+id,userId,name,category,level,progress
+skill_s1,student,C,language,Advanced,80
+skill_s2,student,Java,language,Advanced,85
+skill_s3,student,Python,language,Intermediate,60
+skill_s4,student,JavaScript,language,Intermediate,70
+skill_s5,student,HTML,technical,Advanced,90
+skill_s6,student,MySQL,technical,Intermediate,72
+skill_s7,student,Communication,soft,Advanced,80
+skill_s8,student,Teamwork,soft,Advanced,85
+skill_d1,dev_user,TypeScript,language,Advanced,90
+skill_d2,dev_user,React.js,framework,Advanced,92
+skill_d3,dev_user,Tailwind CSS,tool,Advanced,95
